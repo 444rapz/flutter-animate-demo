@@ -84,7 +84,6 @@ class DemoPage extends StatelessWidget {
 
           SizedBox(height: 20),
 
-          // API 10 - fadeIn + slideX (chain 2 API sekaligus)
           Text('API 10: Chain fadeIn + slideX', style: TextStyle(fontSize: 18))
             .animate()
             .fadeIn(duration: 600.ms)
